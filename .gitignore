@@ -1,2 +1,21 @@
-yolo11x-pose.pt
-tennis_pose_dataset/videos/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+tennis_env/
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Data
+data/output/
+data/reports/
+
+# Outros
+.DS_Store
+*.log
